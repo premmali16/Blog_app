@@ -1,0 +1,30 @@
+.navbar{
+    /* padding: 20px; */
+    color: #fff;
+    /* margin:5px; */
+}
+.navbar .logo{
+    background-color: #333;
+    padding: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar .nav-links{
+    margin-left:10px;
+    margin-top: 10px;
+    color: #fff;
+    display: flex;
+    gap: 20px;
+}
+.navbar .nav-list{
+    color: black;
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.vertical-line{
+    border-bottom: 1px solid #e2dddd;
+    height: 5px;
+    width: 100%;
+    /* margin: 0 10px; */
+}

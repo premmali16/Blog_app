@@ -1,0 +1,67 @@
+/* Form page styles */
+form {
+	max-width: 720px;
+	margin: 28px auto;
+	padding: 20px;
+	background: #ffffff;
+	border-radius: 10px;
+	box-shadow: 0 6px 18px rgba(33, 33, 33, 0.08);
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+select,
+input[type="text"],
+input[type="url"],
+textarea {
+	width: 100%;
+	padding: 10px 12px;
+	border: 1px solid #d1d5db;
+	border-radius: 8px;
+	font-size: 14px;
+	outline: none;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+	border-color: #6366f1;
+	box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.08);
+}
+
+button[type="submit"] {
+	padding: 10px 16px;
+	background: #4f46e5;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	font-weight: 600;
+	cursor: pointer;
+	align-self: flex-end;
+}
+
+button[type="submit"]:hover {
+	background: #4338ca;
+}
+
+/* Make the textarea a bit taller */
+textarea {
+	min-height: 120px;
+	resize: vertical;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+	form {
+		margin: 16px;
+		padding: 14px;
+	}
+
+	button[type="submit"] {
+		width: 100%;
+		align-self: stretch;
+	}
+}
+
